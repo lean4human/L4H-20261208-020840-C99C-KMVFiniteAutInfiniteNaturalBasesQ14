@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "No characteristic or named base field is imposed. Dimension zero gives only one natural basis class, and finite fields give finitely many bases in every finite dimension.",
+      "clause": "existential-field-dimension",
+      "conclusion": "One common algebra witnesses both finiteness and infinitude.",
+      "definitions": "The group and module instances package the underlying k-vector space. Module.Basis indexed by Fin n gives finite dimension, and finrank verifies that dimension.",
+      "dependencies": "The target uses Lean field and module structures and Mathlib finite basis definitions.",
+      "hypotheses": "The space and product are the same in all the remaining conjuncts.",
+      "nonvacuity": "The fixed declaration constructs a two-dimensional example over the complex numbers.",
+      "quantifiers": "The final question asks for existence over a field. Lean binds the field, additive group, module, dimension and product existentially.",
+      "scope_and_credit": "The finite-dimensional convention appears in §1.1, and the final question appears in §2.2.2, p. 22.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An arbitrary finite basis can be reindexed by Fin n. All choices of this reindexing differ by a permutation.",
+      "clause": "evolution-product-and-basis",
+      "conclusion": "The subtype supplies all actual natural bases of the witness, using one finite index set.",
+      "definitions": "The curried linear map is bilinear, and Module.Basis supplies linear independence and spanning.",
+      "dependencies": "Mathlib provides Module.Basis, finrank and linear maps.",
+      "hypotheses": "The target requires a natural basis and explicitly asserts commutativity, which also follows by bilinear expansion. Its product has no associativity or unit condition.",
+      "nonvacuity": "The standard coordinate basis is natural for the witness with product (xz+yw,0).",
+      "quantifiers": "Mixed products vanish for every pair of distinct indices in each natural basis.",
+      "scope_and_credit": "The definitions agree with §1.1, p. 3. The witness is Proposition 14 with n=1 and is already in the 2018 literature.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vector whose own square is zero can still have a nonzero product with another vector.",
+      "clause": "zero-annihilator",
+      "conclusion": "Non-degeneracy applies to the same algebra that has both required cardinality properties.",
+      "definitions": "The left annihilator agrees with the two-sided annihilator by commutativity. Zero belongs to it by linearity.",
+      "dependencies": "The target uses equality and bilinear multiplication.",
+      "hypotheses": "The implication imposes exactly zero annihilator.",
+      "nonvacuity": "Multiplying (x,y) by (1,0) and (0,1) gives (x,0) and (y,0), so the witness has zero annihilator.",
+      "quantifiers": "The annihilator test ranges over every vector x and every multiplier y.",
+      "scope_and_credit": "Section 1.1 identifies zero annihilator with nonzero squares of natural basis vectors. Proposition 14 proves zero annihilator for its examples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition permits arbitrary invertible linear transformations that obey the identity regardless of their matrix in a given basis.",
+      "clause": "full-automorphisms",
+      "conclusion": "Finite (KMVQuestion14.Aut μ) imposes finiteness of the full group.",
+      "definitions": "The type is the carrier of the full group of k-valued algebra automorphisms. Finiteness of the group is finiteness of this carrier.",
+      "dependencies": "The adapter identifies this carrier definitionally with the carrier of the upstream automorphism subgroup.",
+      "hypotheses": "The only condition beyond a linear equivalence is multiplication preservation.",
+      "nonvacuity": "For the witness every automorphism fixes the unique nonzero idempotent (1,0) and acts by a sign on (0,1). Both signs preserve multiplication.",
+      "quantifiers": "The subtype ranges over every invertible k-linear self-map and tests multiplication on all pairs of vectors.",
+      "scope_and_credit": "This is Aut(A)(k) in §1.1. The group calculation is already in Gonçalves et al. §5.1, Calderón Martín et al. Theorem 26 and Remark 29, and Proposition 14 at n=1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A perfect finite-dimensional algebra has only one class by Theorem 4. The witness has one-dimensional square inside its two-dimensional carrier.",
+      "clause": "basis-quotient-and-infinitude",
+      "conclusion": "Infinitude requires infinitely many distinct classes, as requested by the final interrogative.",
+      "definitions": "The setoid identifies precisely reordering and rescaling by nonzero field elements. The terminal Infinite conjunct is on the quotient of all natural bases.",
+      "dependencies": "Mathlib units and Lean Quotient implement the equivalence. The pinned upstream theorem supplies the injection from the natural numbers.",
+      "hypotheses": "The bases in the quotient are for the same multiplication as the full automorphism group.",
+      "nonvacuity": "For positive integers t the bases ((1,t),(-t,1)) have determinant 1+t² and vanish in mixed product. If their first lines coincide without a swap the parameters agree. A swap requires ts=-1, which is impossible.",
+      "quantifiers": "The equivalence existentially quantifies every permutation and an independent unit for each index. It checks the equality at every index.",
+      "scope_and_credit": "The survey states the question as new. Gonçalves et al. Lemma 3.15 supplies the older basis equations. Boudi et al. give structural basis results. The pinned TrureTuring proof formally verifies an infinite separated family for the known finite-group example.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5e7cd7f0b747cc7019497c86d2898b9a0d93fa135adbe89ccfdd873949186bd9",
+  "repository": "lean4human/L4H-20261208-020840-C99C-KMVFiniteAutInfiniteNaturalBasesQ14",
+  "reviewer_operation": "site-review-oyQQqwmhMibXXrODjTmSACQutzoa8olKOZCJS4lbTa0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The full Q14 passage and the §1.1 definitions and conventions fix the meaning of the final interrogative. The manuscript states precisely its existence assertion. The Chinese text has the same field and dimension quantification, annihilator condition, full automorphism group and two operations on natural bases. The Lean target fixes these in the same order on one multiplication and takes infinitude of the quotient of all actual natural bases. The survey records the question as new and supplies the finite-group example through Proposition 14 at n=1. Earlier papers already give the algebra and group, and the 2018 basis equations admit the infinite family. The fixed Lean result proves its separation under arbitrary permutations and independent complex units and certifies the complete positive answer.",
+  "source_digest": "3c95255fd11d1e753f88cdc16eaa7c5420b3fc1727e2e8cc879b0157bd692335",
+  "target_id": "proposition"
+}
