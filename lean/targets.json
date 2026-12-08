@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-020840-C99C-KMVFiniteAutInfiniteNaturalBasesQ14",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a field $k$ and a finite-dimensional non-degenerate evolution $k$-algebra $A$ such that the full automorphism group $\\operatorname{Aut}_k(A)$ is finite and the set of natural bases of $A$, modulo permutations and independent nonzero scalar multiples of the basis vectors, is infinite?\n\nEquivalently, prove or disprove this existence assertion.",
+          "title": "Infinite natural-basis quotient with finite automorphism group (Kaygorodov–Martín González–Viruel, Question 14, final part)",
+          "value": "The question tests whether finiteness of the full multiplication automorphism group constrains the number of essentially distinct natural bases of a finite-dimensional non-degenerate evolution algebra. It connects the algebra's multiplication symmetries to the freedom of orthogonal changes of natural basis."
+        },
+        "zh": {
+          "statement": "是否存在一个域 $k$ 及其上的有限维非退化演化代数 $A$，使得全自同构群 $\\operatorname{Aut}_k(A)$ 有限，而 $A$ 的自然基在基向量置换与各自独立的非零数乘下的等价类集合无限？\n\n请证明或否证此存在性命题。",
+          "title": "有限全自同构群与无限自然基商（Kaygorodov、Martín González 与 Viruel，第14问末问）",
+          "value": "此问考察有限维非退化演化代数的全乘法自同构群有限是否约束本质不同的自然基数量，联系乘法的对称性与自然基正交变换的自由度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2610.22248v1, §2.2.2, Question 14, p. 22, final interrogative. Definitions in §1.1, p. 3.",
+        "path": "README.md",
+        "prior_credit": "The survey's Proposition 14 (n=1) already provides the two-dimensional algebra and its finite full automorphism group. Its discussion of orthogonal bases of V shows basis infinitude over the complex field for larger n. Gonçalves, Gonçalves, Martín Barquero, Martín González and Siles Molina (arXiv:1807.02362v1, Lemma 3.15 and §5.1) give the same algebra A_{8,1}, the natural-basis equations and the full automorphism group. Calderón Martín, Fernández Ouaridi and Kaygorodov (arXiv:2303.00862v1, Theorem 26 and Remark 29) also give the full group. Boudi, Cabrera Casado and Siles Molina (arXiv:2006.14460v1, Theorem 2.11, Corollary 2.13 and Proposition 2.16) provide the structural basis results. TrureTuring's FiniteAutomorphismsInfiniteNaturalBases.result at 5946c2135a8058501e3e5253290a7f766ae1443c verifies an infinite family of distinct natural-basis classes for this finite-group algebra, supplying the complete positive existence answer. The original question and these earlier ingredients retain their respective attribution.",
+        "revision": "dcd328f16345743f529b1e9bf4771f52e36acef5",
+        "sha256": "3c95255fd11d1e753f88cdc16eaa7c5420b3fc1727e2e8cc879b0157bd692335"
+      },
+      "state": "preparing",
+      "target_digest": "6f52a29e7eb87f2790905e50a508e4601108dcd71e5464935c6134da0e5c22e0"
+    }
+  }
 }
