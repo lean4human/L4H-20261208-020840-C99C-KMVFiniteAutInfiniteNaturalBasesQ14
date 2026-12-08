@@ -24,6 +24,30 @@
           "value": "此问考察有限维非退化演化代数的全乘法自同构群有限是否约束本质不同的自然基数量，联系乘法的对称性与自然基正交变换的自由度。"
         }
       },
+      "review": {
+        "boundary_cases": "An empty basis, a one-dimensional algebra, a finite field, or a perfect algebra cannot witness infinitely many classes. No extra perfectness, characteristic or finite-field condition is part of the hypothesis.",
+        "correspondence": {
+          "conclusion": "Its full group of invertible linear multiplication automorphisms is finite, and the quotient of all its natural bases by permutations and independent nonzero rescalings is infinite.",
+          "correspondence": "Both language versions and the Lean target express the single existence assertion. Fin n indexing counts all bases after the permutation quotient. Scalar units are precisely the nonzero scalars of the field.",
+          "definitions": "Section 1.1 defines evolution algebras by a natural basis with zero mixed products, states the finite-dimensional convention, identifies non-degeneracy with zero annihilator, and defines Aut(A) as the group of k-valued automorphisms.",
+          "hypotheses": "The same finite-dimensional commutative bilinear algebra over an existentially chosen field has a natural basis and zero annihilator.",
+          "reviewer": "site-review-oyQQqwmhMibXXrODjTmSACQutzoa8olKOZCJS4lbTa0",
+          "scope": "The target covers the complete final interrogative of Question 14. The general description and the criterion for finiteness are the other two parts of Question 14.",
+          "source_statement": "arXiv:2610.22248v1, §2.2.2, Question 14, p. 22. “Can it be infinite for an algebra whose automorphism group is finite?” The antecedent is the set of natural bases up to permutation and scaling of a non-degenerate evolution algebra."
+        },
+        "dependencies": "The frozen target imports three Mathlib modules. The local adapter uses the pinned TrureTuring result and the exact frozen target. The cited published results supply the older algebra, basis equations and full group.",
+        "domains": "A field and a finite-dimensional vector space over it are chosen existentially. The bilinear product is on the whole space. The automorphisms act on that space and the quotient ranges over all its natural bases.",
+        "evidence": {
+          "audit_sha256": "7cf69b54273e7580d5deff2b8097799841d26abe54b9a7f7a7268d71d800686f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5e7cd7f0b747cc7019497c86d2898b9a0d93fa135adbe89ccfdd873949186bd9"
+        },
+        "nonvacuity": "The two-dimensional complex product (xz+yw,0) has zero annihilator, two full automorphisms and infinitely many pairwise inequivalent natural bases.",
+        "preparer": "site-publication-dcd328f16345743f529b1e9bf4771f52e36acef5",
+        "reviewer": "site-review-oyQQqwmhMibXXrODjTmSACQutzoa8olKOZCJS4lbTa0",
+        "source_sha256": "3c95255fd11d1e753f88cdc16eaa7c5420b3fc1727e2e8cc879b0157bd692335",
+        "target_digest": "6f52a29e7eb87f2790905e50a508e4601108dcd71e5464935c6134da0e5c22e0"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "dcd328f16345743f529b1e9bf4771f52e36acef5",
         "sha256": "3c95255fd11d1e753f88cdc16eaa7c5420b3fc1727e2e8cc879b0157bd692335"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6f52a29e7eb87f2790905e50a508e4601108dcd71e5464935c6134da0e5c22e0"
     }
   }
